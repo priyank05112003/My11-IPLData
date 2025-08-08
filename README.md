@@ -118,5 +118,5 @@ These visualizations help users navigate the data with ease and provide actionab
 
 ## 👨‍💻 Created By
 
-**Dipanshu Modi**  
+**PRIYANK SHEKHAR**  
 B.Tech Computer Science, KIIT University
